@@ -9,7 +9,7 @@ This repo will be used as the storage for online functions of ScratchSekai!
 and the downloads!
 and no is not java related(edit okay it kinda is..)
 
-how to install? click [here!](https://github.com/tingsekai2013/scratchsekai/install.md/)
+how to install? click [here!](https://github.com/tingsekai2013/scratchsekai/blob/main/install.md)
 
 - third-party game assets/music remain property of their respective owners and are not covered by the MIT license.
 ### features
